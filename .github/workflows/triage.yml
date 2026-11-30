@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Label pull request
-        uses: Homebrew/actions/label-pull-requests@d482da0e602890d3160aade42e72c8556103bf04 # 2026.10.26.1
+        uses: Homebrew/actions/label-pull-requests@61b401267256bb9c047d6d1481b176d5772a0ba7 # 2026.11.23.1
         if: always()
         with:
           token: ${{ secrets.BOT_TOKEN }}

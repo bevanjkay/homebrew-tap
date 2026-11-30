@@ -1,6 +1,6 @@
 cask "fluro-printer" do
-  version "7.0.0"
-  sha256 "0140f1c72e98490e8eef0a6022f95baa8d203469775dbd6aecf8752bdc3c1c6c"
+  version "64"
+  sha256 "391772fa3b2b4b107cd0ea7c90ae2c95aa217690c0f579f76a914b3970e758c2"
 
   url "https://api.fluro.io/download/58afc74c7b3e1d3b73f7a949?version=#{version}"
   name "Fluro Printer"

@@ -1,8 +1,8 @@
 cask "bmd-desktop-video" do
   require "#{HOMEBREW_TAP_DIRECTORY}/bevanjkay/homebrew-tap/cmd/lib/bmd_download_strategy"
 
-  version "16.5.0,972ce0d08c984008bc3b68b128ec1a62,2a7b96a4684847b8874a9704a66a0221"
-  sha256 "8935dacf8a0cdf41164c34402897aa3c44e8688b70674b82ee2daaeb7379a082"
+  version "16.6.0,a812801e60db4d26818c9fee88d6f827,1d321868eee743d09a8b6191a2c0410e"
+  sha256 "929020edc8e10e0f48e4a91511aafa13a606c56f4035e8ff82bc03bcf6855ccc"
 
   url "https://www.blackmagicdesign.com/api/register/us/download/#{version.csv.third}",
       using: BmdDownloadStrategy,

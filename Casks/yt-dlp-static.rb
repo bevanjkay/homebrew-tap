@@ -1,6 +1,6 @@
 cask "yt-dlp-static" do
-  version "2026.11.23"
-  sha256 "57654854886d0398a798895aadf5173e2749fbb5e249b9f3728022ab376e11fb"
+  version "2026.12.06"
+  sha256 "4cc85940e10e5d7f8705d1461dba87fda6d9f703fc3ea3de978349c4492c1417"
 
   if OS.not_tier_one_configuration?
     depends_on cask: "bevanjkay/tap/ffmpeg-static"

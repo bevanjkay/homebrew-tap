@@ -23,6 +23,12 @@ cask "tallyarbiter" do
     run "/usr/bin/xattr", args: ["-d", "com.apple.quarantine", "{{appdir}}/Tally Arbiter.app"], must_succeed: false
   end
 
+  # The app cancels any quit request that doesn't come from its tray menu
+  uninstall signal: [
+    ["TERM", "dev.josephadams.tallyarbiter"],
+    ["KILL", "dev.josephadams.tallyarbiter"],
+  ]
+
   zap trash: [
     "~/Library/Application Support/tallyarbiter",
     "~/Library/Preferences/com.electron.tallyarbiter.plist",

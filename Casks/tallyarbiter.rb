@@ -1,9 +1,9 @@
 cask "tallyarbiter" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.3.0"
-  sha256 arm:   "a49592a551ce8cd100021eb4b89365953e5f9af71fff51f6c8310280356639cf",
-         intel: "dd0e31111f4dc97a3f5cc96c85d02803d9164ebbfeb56b622d6750b7bf604094"
+  version "3.3.1"
+  sha256 arm:   "671552e58fb9a4d6cf114e0ec45e5639766c5eb19d819ec50959632cb79e4736",
+         intel: "03d64e64321581ef350bca40d2452ebf6dbd246d7c611d1e571faf9543995937"
 
   url "https://github.com/josephdadams/TallyArbiter/releases/download/v#{version}/tallyarbiter-v#{version}-mac-#{arch}.dmg"
   name "TallyArbiter"
@@ -22,6 +22,12 @@ cask "tallyarbiter" do
   postflight_steps do
     run "/usr/bin/xattr", args: ["-d", "com.apple.quarantine", "{{appdir}}/Tally Arbiter.app"], must_succeed: false
   end
+
+  # The app cancels any quit request that doesn't come from its tray menu
+  uninstall signal: [
+    ["TERM", "dev.josephadams.tallyarbiter"],
+    ["KILL", "dev.josephadams.tallyarbiter"],
+  ]
 
   zap trash: [
     "~/Library/Application Support/tallyarbiter",

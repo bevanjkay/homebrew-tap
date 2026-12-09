@@ -1,6 +1,6 @@
 cask "node-static" do
-  version "26.14.0"
-  sha256 "bcc0f65ebcb2df4725584cb2236ce33cdb8671e08ae77ef6de6461ec239f65a0"
+  version "26.15.0"
+  sha256 "2fc13a2c6e32b393d0d088edfab3751c8fe965651c353108e2f788f984e563fb"
 
   url "https://nodejs.org/dist/v#{version}/node-v#{version}.pkg"
   name "Node"

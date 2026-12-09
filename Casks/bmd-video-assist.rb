@@ -1,8 +1,8 @@
 cask "bmd-video-assist" do
   require "#{HOMEBREW_TAP_DIRECTORY}/bevanjkay/homebrew-tap/cmd/lib/bmd_download_strategy"
 
-  version "3.23.0,140d4ff9d99948a08de08640f2bfa577,1a7727e6be71467eb1e6a76a24d8f4e9"
-  sha256 "ebe5e88877f15dcdc214ad400bbb4094b10be8ca209bd8ed40a2db54fae6698e"
+  version "3.24.0,d2b25e605a584ddabc1b5d5ffd755ace,630baab2f2dc4a5499ba54d39af3c33d"
+  sha256 "9636e2037664908f070d09043170b13733721102d272e4a1c5de9c90effc2a34"
 
   url "https://www.blackmagicdesign.com/api/register/us/download/#{version.csv.third}",
       using: BmdDownloadStrategy,

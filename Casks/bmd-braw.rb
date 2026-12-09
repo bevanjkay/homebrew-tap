@@ -1,8 +1,8 @@
 cask "bmd-braw" do
   require "#{HOMEBREW_TAP_DIRECTORY}/bevanjkay/homebrew-tap/cmd/lib/bmd_download_strategy"
 
-  version "6.0.0,cc0d658e57dd42f281e1059ae3366baf,09d9af99bb4a46be8baedc7f7c1405dd"
-  sha256 "42c28251d4cb30cd7004fa5a6287e5a20ebf219b4aca17638ff119e736d453d0"
+  version "6.1.0,a9e6f33e66e849f698c727239da7ecdb,212f3b8e445b4b79a37db60c01fc5dd1"
+  sha256 "b4bc3dfe040a913e0fa461e51fc9b49da8a70b451c71c608386a5ffd33d91b91"
 
   personal_details = if File.exist?("#{Dir.home}/.personal_details.json")
     JSON.parse(File.read("#{Dir.home}/.personal_details.json"))

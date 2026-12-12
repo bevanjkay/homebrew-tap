@@ -1,6 +1,6 @@
 cask "bldesk" do
-  version "1.0.63-beta.7"
-  sha256 "f37c9cb7ac266be1d4434224ca081c6bb8a3290702d3478cdf41c0279dbe3c9d"
+  version "1.0.63-beta.8"
+  sha256 "202c1c770dbfa6516661e73deae4d3a04127f9654870f22220409612e4da1f49"
 
   url "https://github.com/termau/bldesk/releases/download/v#{version}/BLDesk-#{version}-mac-universal.dmg"
   name "BLDesk"

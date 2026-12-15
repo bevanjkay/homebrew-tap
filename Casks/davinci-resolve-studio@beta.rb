@@ -1,8 +1,8 @@
 cask "davinci-resolve-studio@beta" do
   require "#{HOMEBREW_TAP_DIRECTORY}/bevanjkay/homebrew-tap/cmd/lib/bmd_download_strategy"
 
-  version "21.2.1,26c0f3fee6c042a09b025c5d14accb01,9763315833ea4d36b9adb83d6d41c656,"
-  sha256 "6cb3caa36c6b43b5461f44ac4451d2ee0aff40764c825caeb0d9e945592837e8"
+  version "21.2.2,80ec658fb65a44f0b89513d6be9fd964,13304eb0c9e2449399517f637cbaaf2a,"
+  sha256 "f23e60fd72c9a865118e1a42e7eced72ab560ad26ffc6bdd21ee528ddf5a572c"
 
   personal_details = if File.exist?("#{Dir.home}/.personal_details.json")
     JSON.parse(File.read("#{Dir.home}/.personal_details.json"))

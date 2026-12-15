@@ -12,5 +12,6 @@
     "davit": "homebrew/cask",
     "mixing-station": "homebrew/cask",
     "ndi-core-suite": "homebrew/cask/ndi-tools",
+    "tallyarbiter": "homebrew/cask/tally-arbiter",
     "zen-browser": "homebrew/cask"
 }

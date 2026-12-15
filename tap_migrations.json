@@ -1,6 +1,7 @@
 {
     "adobe-fonts-revealer": "bevanjkay/formulae",
     "allen-and-heath-midi-control": "homebrew/cask",
+    "auracle-x": "homebrew/cask",
     "b-loopback": "homebrew/cask/loopback",
     "b-output-factory": "homebrew/cask/output-factory",
     "bible-import": "bevanjkay/formulae",

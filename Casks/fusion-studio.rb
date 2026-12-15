@@ -1,8 +1,8 @@
 cask "fusion-studio" do
   require "#{HOMEBREW_TAP_DIRECTORY}/bevanjkay/homebrew-tap/cmd/lib/bmd_download_strategy"
 
-  version "21.2.1,4963c2f84cfb458c92f9f9ad8e188cba,974d6c6043fb4d86a17b2d2fa6a84289"
-  sha256 "9e490e73a2d56410e467bf51f429c27ea426cfba61d35d8ac4fafd60e9e15141"
+  version "21.2.2,d3870f68408347a092360d8458ef589e,e2e8307590be450ebff8ce7962cd47a6"
+  sha256 "6f93db3b54c1a72ab63672e350274df430a5dbadc6900dc04414ac44616e8256"
 
   url "https://www.blackmagicdesign.com/api/register/au/download/#{version.csv.third}",
       using: BmdDownloadStrategy,

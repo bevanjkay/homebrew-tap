@@ -10,6 +10,7 @@
     "dante-via": "homebrew/cask",
     "dante-virtual-soundcard": "homebrew/cask",
     "davit": "homebrew/cask",
+    "decimator-ucp": "homebrew/cask",
     "enttec-emu": "homebrew/cask",
     "mixing-station": "homebrew/cask",
     "ndi-core-suite": "homebrew/cask/ndi-tools",

@@ -1,9 +1,9 @@
 cask "rapidraw" do
   arch arm: "15_aarch64", intel: "15-intel_x64"
 
-  version "1.7.3"
-  sha256 arm:   "f813ebfdc9f2d7d28b86d0742303a5db0b9b23245711516dd1a684be44fca5a1",
-         intel: "2cbd54f3139239e303ace3069fffca0a010fb4c041c9b6d574fc77d19e2df4d3"
+  version "1.7.4"
+  sha256 arm:   "d1b1d073287ae51d0678714bfc4313d25a31b10285d1557809dfc8990e090b2a",
+         intel: "837fe081b2c21cec3604d76d44140fa93ab6ef737732c9b2e6a093ea89bce652"
 
   url "https://github.com/CyberTimon/RapidRAW/releases/download/v#{version}/02_RapidRAW_v#{version}_macos-#{arch}.dmg"
   name "RapidRAW"

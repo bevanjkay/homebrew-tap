@@ -2,11 +2,11 @@ cask "squirrelscan" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "0.0.198"
-  sha256 arm:          "fcd45c68d316282973a4fbfc6feb7b5d9b9de3924a60a71e182b898f45623df6",
-         intel:        "d224c5e7d9fa89848b276adb7e3c13cec6e07cc97fdcc5612bc05645ae0fa198",
-         arm64_linux:  "bc5e6be7a7cd4a94eb0ca6067c81c860c0130aeb1d1bcd9aee9ea0b18543931d",
-         x86_64_linux: "ccb546e44d2b133dcf1bda47016e3d29a6bff7a2f053f5d34dba9d52e1c64291"
+  version "0.0.199"
+  sha256 arm:          "d2b1da3d199bc2e2b79d75d97ed28ec60360e7966606f26185d9d9e37a16f05b",
+         intel:        "ea24e602c6bd09a4b7c9b43e090936d64aac1c18264b966ce5b5f965503afa00",
+         arm64_linux:  "9f9bd7dad8100d116bf4ed5684ee924c92a285391bba9db45c594eb87df58df1",
+         x86_64_linux: "457243be2a41e28f733b69a3a4f0880bc5ae8cc104ed57b9989954521cd519d0"
 
   url "https://github.com/squirrelscan/squirrelscan/releases/download/v#{version}/squirrel-#{version}-#{os}-#{arch}"
   name "SquirrelScan"

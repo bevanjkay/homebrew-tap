@@ -1,8 +1,8 @@
 cask "bmd-atem" do
   require "#{HOMEBREW_TAP_DIRECTORY}/bevanjkay/homebrew-tap/cmd/lib/bmd_download_strategy"
 
-  version "11.0.1,7210b0059668461d989ce376ae7fc8b7,ffb410c496e24bc3972ae24bb59c00c7"
-  sha256 "668acb328e52d6980cfc28335b0faee242ee38ee4dd5b68021dafe8ec8fda28f"
+  version "11.0.2,dbfa48839322444fb230aae008d8527b,85d7324c5491472f9780bcf15e577a66"
+  sha256 "160af8a85c4dd494ae0c74a95848e2e76dd0a5d532d11f06d9845956696cb549"
 
   url "https://www.blackmagicdesign.com/api/register/us/download/#{version.csv.third}",
       using: BmdDownloadStrategy,

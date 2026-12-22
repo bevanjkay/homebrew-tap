@@ -1,6 +1,6 @@
 cask "propresenter@bleeding-edge" do
-  version "22.2,369229860"
-  sha256 "137613fc71eca5cdf3f50c5f7193b5fa062dcffa893063ccbfdc18524c08b512"
+  version "27,452984834"
+  sha256 "dbf13bed19859666906102d95f9671c5be133cd705aba311359d135c7b4c6625"
 
   url "https://renewedvision.com/downloads/propresenter/mac/ProPresenter_#{version.csv.first}_#{version.csv.second}.zip"
   name "ProPresenter"

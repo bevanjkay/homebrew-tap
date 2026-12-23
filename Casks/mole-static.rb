@@ -1,5 +1,5 @@
 cask "mole-static" do
-  version "1.77.0"
+  version "1.78.0"
   sha256 "90a398173526aeadc640639b4a84405c3906e719ab6fa9de7ea4cc6d001ee6c3"
 
   url "https://raw.githubusercontent.com/tw93/mole/V#{version}/install.sh"

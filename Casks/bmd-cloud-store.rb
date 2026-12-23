@@ -1,8 +1,8 @@
 cask "bmd-cloud-store" do
   require "#{HOMEBREW_TAP_DIRECTORY}/bevanjkay/homebrew-tap/cmd/lib/bmd_download_strategy"
 
-  version "2.1.1,0f4162e6037a4cd7880dc17cac242910,aa2021181e3949a0958eab1fd14b8225"
-  sha256 "d0d4e969309e1afc6f8a662259856232fff7447e20ac5ea65655a2b929cdbfa6"
+  version "2.1.2,e7470c9ece344d4f89cfd43e782f505d,9caeaf6c38c140e29722fb900235fd1f"
+  sha256 "019d32ebd6b3792c1c9ecf5a588f9445e761fa373e8904333d8d0ffea84eb924"
 
   url "https://www.blackmagicdesign.com/api/register/us/download/#{version.csv.third}",
       using: BmdDownloadStrategy,

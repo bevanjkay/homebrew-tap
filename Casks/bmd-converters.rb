@@ -1,8 +1,8 @@
 cask "bmd-converters" do
   require "#{HOMEBREW_TAP_DIRECTORY}/bevanjkay/homebrew-tap/cmd/lib/bmd_download_strategy"
 
-  version "12.4.2,a665fa96978541ee8fa42a9b0b459bf9,4885f2ed82e44c588aac47501f56b967"
-  sha256 "848a7295450028cdb08c5af99124c1eba333712a381b994f8c74dd8451617017"
+  version "12.4.3,41e2c9a3f33741fcad9aef1d47adabeb,169e3a5c5cfc4e899c05a27ee13b875e"
+  sha256 "95d0f6dc35de341686e1c6cb90070f4b32f8935941ed24e6631def4dbb1920c1"
 
   url "https://www.blackmagicdesign.com/api/register/us/download/#{version.csv.third}",
       using: BmdDownloadStrategy,

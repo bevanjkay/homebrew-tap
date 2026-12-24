@@ -1,8 +1,8 @@
 cask "bmd-hyperdeck" do
   require "#{HOMEBREW_TAP_DIRECTORY}/bevanjkay/homebrew-tap/cmd/lib/bmd_download_strategy"
 
-  version "9.0.2,220c3c214d6d4e3a80adc4394d12d5d9,d15c7daa184d4c77bf29a19ffdffd781"
-  sha256 "7022d3270190b7b12a54fa003e62e2cec3570d03216a242082207f8d347de58d"
+  version "10.0.0,fcdc4ab0a03642399d0ecdebf0613a71,50af2f9bc1f34c0b84c55f10bc51a4c9"
+  sha256 "021637c9145a43491eee622d1c91fbc86923918cf89748b1cfa2e0d031fbc209"
 
   url "https://www.blackmagicdesign.com/api/register/us/download/#{version.csv.third}",
       using: BmdDownloadStrategy,

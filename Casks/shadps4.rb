@@ -1,6 +1,6 @@
 cask "shadps4" do
-  version "2026-12-12,588d2e34faa7f33b72233a16ab94fb0ee8dae40c"
-  sha256 "243071a6a31e93abf66a33ed28caabff97072286db612ba6f58e620edff72fda"
+  version "2026-12-26,3bf20a1c80e8d8aa582479c2c0318ffc4abe5c91"
+  sha256 "5ed3d1822e6fc376689c32043738856ae0df2f97706fc64efba78449b8d72f6a"
 
   short_commit = version.csv.second&.slice(0, 7)
   url "https://github.com/shadps4-emu/shadps4-qtlauncher/releases/download/shadPS4QtLauncher-#{version.tr(",", "-")}/shadPS4QtLauncher-macos-qt-#{version.csv.first}-#{short_commit}.zip"

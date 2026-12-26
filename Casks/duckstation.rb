@@ -1,6 +1,6 @@
 cask "duckstation" do
-  version "0.1-13173"
-  sha256 "6127655b244cba28e7b28bbc4c8d7c07e920caf2fcd820b4d3b968346406c3f2"
+  version "0.1-13282"
+  sha256 "a1e3838cf1ded2fd5151d24cedb54bc0a56090abfe63e91493676e57cc188ee3"
 
   url "https://github.com/stenzek/duckstation/releases/download/v#{version}/duckstation-mac-release.zip"
   name "DuckStation"

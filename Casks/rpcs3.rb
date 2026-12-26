@@ -1,6 +1,6 @@
 cask "rpcs3" do
-  version "0.0.44-20775-253dc1f6,253dc1f6cf3abf9269ea14320e115e5a4e3a852f"
-  sha256 "728643aba9a4d52eb5a8f72eb3e053af405259642131d192929043b7bc66d21d"
+  version "0.0.44-20783-127867be,127867be7ace3eb40b2bdc0ac0b2e75bfedce18b"
+  sha256 "215b3612c66cf38524be0ce4f6ff702f44d0038944bbe06543150a7d488f3626"
 
   url "https://github.com/RPCS3/rpcs3-binaries-mac/releases/download/build-#{version.csv.second}/rpcs3-v#{version.csv.first}_macos.7z"
   name "RPCS3"

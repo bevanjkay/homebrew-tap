@@ -1,9 +1,9 @@
 cask "sevenzip-static" do
   arch arm: "mac", intel: "mac-x64"
 
-  version "26.06"
-  sha256 arm:   "b6f17920b4240940461dac8ef4009891881ac44d2a5ead625ede2ec8472185dd",
-         intel: "3af68b124052da7fc2a246c96b0bea6a68bfee389baa788f4cead1a133445586"
+  version "26.07"
+  sha256 arm:   "c3278c141c50d4dbd3a6e884a88ef25802f1b64bdbdd49ee1525c180c58cf400",
+         intel: "83490a0d33191e104116c885673b9f1174e78884e70d981dbdc513e027dac359"
 
   url "https://github.com/ip7z/7zip/releases/download/#{version}/7z#{version.no_dots}-#{arch}.tar.xz"
   name "7zip"
